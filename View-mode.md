@@ -1,0 +1,3 @@
+- Cursor autohide
+- Swipe slides on mobile
+- Open links in new tab

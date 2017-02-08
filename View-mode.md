@@ -1,3 +1,5 @@
 - Cursor autohide
 - Swipe slides on mobile
 - Open links in new tab
+- Virtual laser pointer
+- Progress bar

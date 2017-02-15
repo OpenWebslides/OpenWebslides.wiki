@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Roadmap](Roadmap)
+- [Team](Team)
 
 Editor features
 

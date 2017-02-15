@@ -5,7 +5,7 @@
 
 # Esther De Loof
 
-- CFO
+- Chief Financial Officer
 - UGent liaison
 - International Collaborations
 
@@ -26,4 +26,5 @@
 
 # Florian Dejonckheere
 
+- Chief Technical Officer
 - Chief Software Architect

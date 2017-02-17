@@ -14,5 +14,6 @@ Editor features
 
 Contributing
 
+- [General Guidelines](General Guidelines)
 - [Design Guidelines](Design Guidelines)
 - [Style Guides](Style Guides)

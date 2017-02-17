@@ -1,6 +1,6 @@
 | Aspect | Ruby | Node.js |
 | --- | --- | --- |
-| Paradigm |  | Event-driven (efficient I/O scheduling) |
+| Paradigm |  | Event-driven (async I/O) |
 | Maturity | Stable | Somewhat stable |
 | LTS support | 36 months/24 months | 30 months |
 |  |  |  |
@@ -12,4 +12,4 @@
 
 # Node.js
 
-- I/O driven
+- Event-driven

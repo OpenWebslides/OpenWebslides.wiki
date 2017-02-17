@@ -1,7 +1,6 @@
 - [Home](Home)
 - [Roadmap](Roadmap)
 - [Team](Team)
-
 - [Technology](Technology)
 
 Editor features

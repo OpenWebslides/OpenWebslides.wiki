@@ -47,11 +47,10 @@ making a real contribution.**
 
 ## **Format text to support scanning**
 
-Most of the time people spend on a page is spent scanning in search of something.
+Most of the time people spend on a page is spent scanning in search of something. Here is what you can do to make it easier for them:
 
-Here is what you can do to make it easier for them:
+#### Use plenty of headlines.
 
-#### Use plenty of headlines
 Well-written, thoughtful headlines are an informal outline or table of contents for a page and help you which parts to read, scan or skip.
 
 **In general you'll want to use more headlines than you think!**

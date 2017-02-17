@@ -2,6 +2,7 @@
 
 - [React](https://facebook.github.io/react/)
 - [Redux](http://redux.js.org/docs/introduction/)
+- [Babel](https://babeljs.io/)
 
 # Back-end
 

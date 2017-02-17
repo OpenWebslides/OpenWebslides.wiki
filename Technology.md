@@ -5,3 +5,11 @@
 | LTS support | 36 months/24 months | 30 months |
 |  |  |  |
 |  |  |  |
+
+# Ruby
+
+- Syntactic flexibility
+
+# Node.js
+
+- I/O driven

@@ -2,6 +2,8 @@
 - [Roadmap](Roadmap)
 - [Team](Team)
 
+- [Technology](Technology)
+
 Editor features
 
 - [View mode](View mode)

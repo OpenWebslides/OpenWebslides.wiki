@@ -1,0 +1,3 @@
+# Idea Wall
+
+### Anything goes

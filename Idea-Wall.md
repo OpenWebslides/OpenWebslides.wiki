@@ -1,3 +1,3 @@
-# Idea Wall
+## Anything goes!
 
-### Anything goes
+- 2 separate stylesheets for layout and style

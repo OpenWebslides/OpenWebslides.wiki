@@ -10,4 +10,4 @@
 # Continuous Integration
 
 - [Travis CI](https://travis-ci.org/) for build and test automation
-- [Gulp](http://gulpjs.com/)
+- [Gulp](http://gulpjs.com/) as task runner

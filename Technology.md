@@ -1,7 +1,6 @@
 | Aspect | Ruby | Node.js |
 | --- | --- | --- |
 | Server architecture | Depending on server* | Event-driven (async I/O) |
-| Maturity | Stable | Somewhat stable |
 | LTS support | 36 months/24 months | 30 months |
 |  |  |  |
 |  |  |  |
@@ -11,7 +10,9 @@
 # Ruby
 
 - Syntactic flexibility
+- More experience in team
 
 # Node.js
 
-- Event-driven
+- Non-blocking
+- Monolithic application entirely in JavaScript

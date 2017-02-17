@@ -15,5 +15,5 @@
 
 # Node.js
 
-- Non-blocking
-- Project entirely in JavaScript
+- Non-blocking by default
+- Project written entirely in JavaScript

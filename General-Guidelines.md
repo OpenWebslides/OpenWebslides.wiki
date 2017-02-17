@@ -1,5 +1,3 @@
-# General guidelines for contributors
-
 ## Use Pull Requests
 
 If you want to submit code, please use a GitHub pull request.

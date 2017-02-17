@@ -1,6 +1,6 @@
 
 
-These pointers are based heavily on [Don't Make Me Think ](http://www.sensible.com/dmmt.html) by Steve Krug. If you are at all interested in usability and/or UI/UX design, you should definitely read this book.
+These pointers are based **heavily** on [Don't Make Me Think ](http://www.sensible.com/dmmt.html) by Steve Krug. If you are at all interested in usability and/or UI/UX design, you should definitely read this book.
 
 * [Bol.com Link](https://www.bol.com/nl/p/don-t-make-me-think/1001004002431177/)
 * [Amazon.com Link](https://www.amazon.com/Dont-Make-Me-Think-Usability/dp/0321344758)

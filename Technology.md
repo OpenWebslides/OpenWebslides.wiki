@@ -1,5 +1,4 @@
-# Ruby/Ruby on Rails
-
-# Node.js
-
-- Event-driven (efficient I/O scheduling)
+| Aspect | Ruby | Node.js |
+| --- | --- | --- |
+| Paradigm | Event-driven (efficient I/O scheduling) |  |
+|  |  |  |

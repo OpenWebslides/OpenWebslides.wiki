@@ -14,5 +14,5 @@ Editor features
 
 Contributing
 
-- [Guidelines](Guidelines)
-- [Style guide](Style guide)
+- [Design Guidelines](Design Guidelines)
+- [Style Guides](Style Guides)

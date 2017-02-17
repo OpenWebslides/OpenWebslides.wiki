@@ -15,4 +15,4 @@
 # Node.js
 
 - Non-blocking
-- Monolithic application entirely in JavaScript
+- Project entirely in JavaScript

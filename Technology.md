@@ -11,6 +11,7 @@
 
 - Syntactic flexibility
 - More experience in team
+- Better error handling
 
 # Node.js
 

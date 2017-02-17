@@ -2,7 +2,7 @@
 - [Roadmap](Roadmap)
 - [Team](Team)
 
-Architecture
+Application architecture
 
 - [Technology](Technology)
 - [Architecture](Architecture)

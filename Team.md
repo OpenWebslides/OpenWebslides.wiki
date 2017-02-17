@@ -26,5 +26,4 @@
 
 # Florian Dejonckheere
 
-- Chief Technical Officer
-- Chief Software Architect
+- Lead Software Architect

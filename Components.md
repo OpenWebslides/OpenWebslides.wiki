@@ -1,5 +1,6 @@
 - Main message
 - Main point
   - Subpoint
+- Quote
 - Image
 - Integration (to be renamed)

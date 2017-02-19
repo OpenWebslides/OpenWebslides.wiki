@@ -3,4 +3,5 @@
   - Subpoint
 - Quote
 - Image
-- Integration (to be renamed)
+- Tables
+- Integration (name to be determined)

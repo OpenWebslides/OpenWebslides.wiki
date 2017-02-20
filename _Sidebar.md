@@ -5,6 +5,8 @@
 Application architecture
 
 - [Architecture](Architecture)
+- [Back-end](Back-end)
+- [Front-end](Front-end)
 
 Editor features
 

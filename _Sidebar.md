@@ -14,6 +14,7 @@ Editor features
 - [View mode](View mode)
 - [Print mode](Print mode)
 - [Components](Components)
+- [Slide types](Slide types)
 - [Layout rules](Layout rules)
 
 Contributing

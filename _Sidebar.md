@@ -4,6 +4,7 @@
 
 Application architecture
 
+- [Architecture overview](Architecture overview)
 - [Back-end](Back-end)
 - [Front-end](Front-end)
 - [Deployment](Deployment)

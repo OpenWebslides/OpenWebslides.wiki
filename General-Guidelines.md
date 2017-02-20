@@ -10,3 +10,7 @@ your code is going to get included in a timely manner. Please use pull requests.
 
 Regardless of the changes you are making, please make sure that your pull request includes
 appropriate unit tests.
+
+## Coding style
+
+- Tab indent is two spaces

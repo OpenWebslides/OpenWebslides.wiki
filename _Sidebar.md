@@ -4,7 +4,6 @@
 
 Application architecture
 
-- [Technology](Technology)
 - [Architecture](Architecture)
 
 Editor features

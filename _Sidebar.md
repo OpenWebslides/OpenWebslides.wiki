@@ -16,6 +16,7 @@ Editor features
 - [Components](Components)
 - [Slide types](Slide types)
 - [Layout rules](Layout rules)
+- [Buttons](Buttons)
 
 Contributing
 

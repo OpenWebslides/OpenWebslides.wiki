@@ -1,0 +1,1 @@
+- Main messages are always on the top of the page

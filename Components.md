@@ -1,6 +1,9 @@
 - Main message
 - Main point
   - Subpoint
+- List of steps
+- Definition list
+- Paragraph
 - Quote
 - Code
 - Image

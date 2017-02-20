@@ -1,0 +1,1 @@
+- [Travis CI](https://travis-ci.org/) for build and test automation

@@ -2,6 +2,7 @@
 - Main point
   - Subpoint
 - Quote
+- Code
 - Image
 - Tables
 - Integration (name to be determined)

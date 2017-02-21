@@ -23,3 +23,7 @@ Contributing
 - [General Guidelines](General Guidelines)
 - [Design Guidelines](Design Guidelines)
 - [Style Guides](Style Guides)
+
+Contributors
+
+- [Bachelorproject HoGent/UGent](Bachelorproject HoGent-UGent)

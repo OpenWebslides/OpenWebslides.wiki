@@ -2,6 +2,12 @@
 - [Roadmap](Roadmap)
 - [Team](Team)
 
+Conceptual
+
+- [Components](Components)
+- [Slide types](Slide types)
+- [Layout rules](Layout rules)
+
 Application architecture
 
 - [Architecture overview](Architecture overview)
@@ -12,9 +18,6 @@ Editor features
 
 - [View mode](View mode)
 - [Print mode](Print mode)
-- [Components](Components)
-- [Slide types](Slide types)
-- [Layout rules](Layout rules)
 - [Buttons](Buttons)
 
 Contributing

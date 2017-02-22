@@ -10,14 +10,20 @@ Access levels:
 - Collaborator (read, write)
 - Member (read private)
 
+This results in the Deck having one of three states:
+
+- **Public**: default, visible to everyone
+- **Private**: visible to owner and collaborators
+- **Protected**: visible to owner, collaborators and members (e.g. members within an organisation)
+
 ### Possible errors
 
 - Using the GitHub data-store, repositories can belong to either a user or an organization
 
-## Data model
+## Data Model
 
-- User
-  - Deck
+Does a Deck consist of several Slides? In that case, how do you simulate a change in ordering?
+If not, isn't a Deck just a huge document?
 
 ## Other
 

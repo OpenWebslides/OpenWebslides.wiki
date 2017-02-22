@@ -11,6 +11,10 @@ your code is going to get included in a timely manner. Please use pull requests.
 Regardless of the changes you are making, please make sure that your pull request includes
 appropriate unit tests.
 
+## Project structure
+
+All client-side code goes into the `app/` directory. All core server-side code goes into the `server/` directory.
+
 ## Coding style
 
 - Tab indent is two spaces

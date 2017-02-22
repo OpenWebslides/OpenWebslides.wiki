@@ -10,6 +10,10 @@ Access levels:
 - Collaborator (read, write)
 - Member (read private)
 
+### Possible errors
+
+- Using the GitHub data-store, repositories can belong to either a user or an organization
+
 ## Data model
 
 - User

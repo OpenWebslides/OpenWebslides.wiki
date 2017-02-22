@@ -4,6 +4,7 @@
 
 Conceptual
 
+- [Questions](Questions)
 - [View mode](View mode)
 - [Print mode](Print mode)
 - [Components](Components)

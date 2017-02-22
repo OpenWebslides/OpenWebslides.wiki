@@ -1,3 +1,5 @@
+The project stack consists of two components: the front-end and the back-end. They are both written in ES6 JavaScript. The two components interact with eachother through a RESTful API.
+
 # Front-end
 
 - [React](https://facebook.github.io/react/) as View Library

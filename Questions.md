@@ -13,3 +13,8 @@ Access levels:
 ## Data-store link
 
 The data-store configuration cannot be changed to prevent dead links in the back-end.
+
+## Other
+
+- Separation of [layout](Layout rules) and style
+- Opinion/Exam question on slide-level or text-level?

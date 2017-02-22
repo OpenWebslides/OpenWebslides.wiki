@@ -4,21 +4,18 @@
 
 Conceptual
 
+- [View mode](View mode)
+- [Print mode](Print mode)
 - [Components](Components)
 - [Slide types](Slide types)
 - [Layout rules](Layout rules)
+- [Buttons](Buttons)
 
 Application architecture
 
 - [Architecture overview](Architecture overview)
 - [Back-end](Back-end)
 - [Front-end](Front-end)
-
-Editor features
-
-- [View mode](View mode)
-- [Print mode](Print mode)
-- [Buttons](Buttons)
 
 Contributing
 

@@ -1,0 +1,5 @@
+## Permissions
+
+Back-end: the platform is granted access to the underlying data-store. This store could be a bare-metal SSH server, the GitHub API, the GitLab API, ...
+
+Due to mismatching features, the permission model has to implemented in the platform. Default permissions: everything is publicly accessible inside the platform, and if possible on the data-store (in the case of GitHub or similar).

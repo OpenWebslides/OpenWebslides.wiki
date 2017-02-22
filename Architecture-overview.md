@@ -11,3 +11,7 @@ The project stack consists of two components: the front-end and the back-end. Th
 # Back-end
 
 - [NodeJS](http://nodejs.org)
+
+# Deployment
+
+- [Travis CI](https://travis-ci.org/) for build and test automation

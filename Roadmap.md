@@ -5,14 +5,7 @@
   - clone, commit, push
 - Starter template*
 - Migration tool*
-- Editor components
-  - Title
-  - Text
-    - List
-    - Quote
-    - Paragraph
-  - Images
-  - Integrations
+- [Components](Components)
 - View mode
   - Presentation engine
   - UI

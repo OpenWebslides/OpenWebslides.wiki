@@ -9,5 +9,4 @@
 - Image
 - Tables
 - Integration (name to be determined)
-
-- Table of contents
+- Table of contents (automatically generated)

@@ -1,8 +1,7 @@
 # Editor features
 
-- GitHub
-  - Authentication
-  - clone, commit, push
+- Authentication
+- Core (git)
 - Starter template*
 - Migration tool*
 - [Components](Components)
@@ -16,7 +15,7 @@
 # Roadmap
 
 ```
-Tests*      GitHub         View         Editor
+Tests*      Core+auth      View         Editor
   |-----|------|------|------|------|------|------|------|
     Migration*      Feed*         Print*      Template*
 ```

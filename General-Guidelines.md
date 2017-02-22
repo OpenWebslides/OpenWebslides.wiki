@@ -1,3 +1,5 @@
+- The entire application and surrounding development (issues, ...) must be written in English
+
 ## Use Pull Requests
 
 If you want to submit code, please use a GitHub pull request.

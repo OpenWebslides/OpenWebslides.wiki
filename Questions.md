@@ -10,9 +10,10 @@ Access levels:
 - Collaborator (read, write)
 - Member (read private)
 
-## Data-store link
+## Data model
 
-The data-store configuration cannot be changed to prevent dead links in the back-end.
+- User
+  - Deck
 
 ## Other
 

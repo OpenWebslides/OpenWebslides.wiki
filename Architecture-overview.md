@@ -10,7 +10,11 @@ The project stack consists of two components: the front-end and the back-end. Th
 
 # Back-end
 
-- [NodeJS](http://nodejs.org)
+- [Ruby on Rails](http://rubyonrails.org/)
+- JBuilder for the JSON API
+- RSpec, FactoryGirl for testing
+- RuboCop for linting
+- RDoc for generating documentation
 
 # Deployment
 

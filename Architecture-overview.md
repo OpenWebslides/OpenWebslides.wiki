@@ -14,7 +14,7 @@ The project stack consists of two components: the front-end and the back-end. Th
 - JBuilder for the JSON API
 - RSpec, FactoryGirl for testing
 - RuboCop for linting
-- RDoc for generating documentation
+- RSpec for API documentation
 
 # Deployment
 

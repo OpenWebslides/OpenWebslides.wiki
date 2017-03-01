@@ -1,3 +1,5 @@
-# UGent CAS
-
-- [http://helpdesk.ugent.be/webhosting/en/cas.php](http://helpdesk.ugent.be/webhosting/en/cas.php)
+- [UGent CAS](http://helpdesk.ugent.be/webhosting/en/cas.php)
+- GitHub
+- Google
+- Facebook
+- Twitter

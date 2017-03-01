@@ -16,6 +16,7 @@ Application architecture
 
 - [Architecture overview](Architecture overview)
 - [Back-end](Back-end)
+  - [Authentication](Authentication)
 - [Front-end](Front-end)
 
 Contributing

@@ -17,3 +17,20 @@ A user has a certain access level:
 - **Member** (read private)
 - **Collaborator** (read, write public, private)
 - **Owner** (read, write, admin public, private)
+
+# Permission table
+
+| Repo access level | User access level | Resulting permissions |
+| ----------------- | ----------------- | --------------------- |
+| Public            | Guest             | R                     |
+|                   | Member            | R                     |
+|                   | Collaborator      | RW                    |
+|                   | Owner             | RWA                   |
+| Protected         | Guest             |                       |
+|                   | Member            | R                     |
+|                   | Collaborator      | RW                    |
+|                   | Owner             | RWA                   |
+| Private           | Guest             |                       |
+|                   | Member            |                       |
+|                   | Collaborator      | RW                    |
+|                   | Owner             | RWA                   |

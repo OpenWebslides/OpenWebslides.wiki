@@ -1,6 +1,4 @@
-## Permission model
-
-Back-end: the platform is granted access to the underlying data-store. This store could be a bare-metal SSH server, the GitHub API, the GitLab API, ...
+The platform is granted access to the underlying data-store. This store could be a bare-metal SSH server, the GitHub API, the GitLab API, ...
 
 ### Possible errors
 

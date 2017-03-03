@@ -13,7 +13,7 @@ This leads us to the following repository permission model:
 
 A user has a certain access level:
 
-- Public (read public)
-- Owner (read, write)
-- Collaborator (read, write)
-- Member (read private)
+- **Guest** (read public)
+- **Owner** (read, write)
+- **Collaborator** (read, write)
+- **Member** (read private)

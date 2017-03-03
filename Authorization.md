@@ -13,10 +13,10 @@ This leads us to the following repository permission model:
 
 A user has a certain access level:
 
-- **Guest** (read public)
-- **Member** (read private)
-- **Collaborator** (read, write public, private)
-- **Owner** (read, write, admin public, private)
+- **Guest** (read public), default access level
+- **Member** (read private), property of `User`
+- **Collaborator** (read, write public, private), property of `Deck`
+- **Owner** (read, write, admin public, private), property of `Deck`
 
 # Permission table
 

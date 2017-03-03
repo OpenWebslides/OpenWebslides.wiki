@@ -1,4 +1,4 @@
-- [UGent CAS](http://helpdesk.ugent.be/webhosting/en/cas.php)
+- [UGent CAS](http://helpdesk.ugent.be/webhosting/en/cas.php) -> [omniauth-cas](https://github.com/dlindahl/omniauth-cas)
 - GitHub
 - Google
 - Facebook

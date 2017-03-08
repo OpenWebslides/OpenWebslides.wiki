@@ -1,15 +1,30 @@
 # User
 
-Responsibilities: lists users, create user, show profile, edit user, destroy user
+- List users
+- (Create user)
+- Show user
+- Update user
+- Destroy user
 
 # Deck
 
-Responsibilities: list user's decks, create deck, show deck, edit deck, destroy deck, assign tags, (import deck)
+- List user's decks
+- Create deck
+- Show deck
+- Update deck
+- Destroy deck
+- Assign tags
+- (Import deck)
 
 # Tag
 
-Responsibilities: list tags, create tag, edit tag, destroy tag, assign to decks
+- List tags
+- Create tag
+- Show tag (decks)
+- Update tag
+- Destroy tag
+- Assign to decks
 
 # Feed
 
-Responsibilities: show feed
+- Show feed

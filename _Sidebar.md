@@ -18,6 +18,7 @@ Application architecture
 - [Back-end](Back-end)
   - [Authentication](Authentication)
   - [Authorization](Authorization)
+  - [API endpoints](API endpoints)
 - [Front-end](Front-end)
 
 Contributing

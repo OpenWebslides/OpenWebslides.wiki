@@ -1,3 +1,8 @@
+# API
+
+- RESTful API
+- Follows [JSON API specification](http://jsonapi.org/format/)
+
 # User
 
 - List users

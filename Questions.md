@@ -1,5 +1,3 @@
-## Data Model
-
 - How to add content?
 - How does saving work?
 

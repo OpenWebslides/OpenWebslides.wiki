@@ -1,5 +1,6 @@
 - How to add content?
 - How does saving work?
+- Organisation of decks: folders, tags, ...?
 
 ## Other
 

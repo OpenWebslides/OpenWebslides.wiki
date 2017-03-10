@@ -6,4 +6,3 @@
 ## Other
 
 - Separation of [layout](Layout rules) and style
-- Opinion/Exam question on slide-level or text-level?

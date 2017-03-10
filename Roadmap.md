@@ -1,21 +1,53 @@
-# Editor features
+# Summer vacation milestone
 
-- Authentication
-- Core (git)
-- Starter template*
-- Migration tool*
-- [Components](Components)
-- View mode
-  - Presentation engine
-  - UI
-- Print mode*
-- Social feed*
-- Tests*
 
-# Roadmap
+## Editor:
 
-```
-Tests*      Core+auth      View         Editor
-  |-----|------|------|------|------|------|------|------|
-    Migration*      Feed*         Print*      Template*
-```
+Must have:
+- create slide
+- delete slide
+- edit slide content
+
+Should have:
+- reorder slides
+
+
+## Platform:
+
+Must have:
+- create deck
+- save deck
+- publish deck
+- share link to deck
+- view deck
+
+Should have:
+- delete deck
+- create account
+- edit account
+- login
+- logout
+- convert .ppt to deck
+
+Could have:
+- delete account
+
+
+## Social Feed:
+
+Must have:
+- get notification when:
+  - a user creates deck
+  - a user updates deck
+
+Should have:
+- view a user's decks
+
+Could have:
+- like a user's activity
+
+
+## To be discussed:
+- How to save decks
+- How to organize decks (tagging / folders)
+- Adding & organizing content on slides

@@ -1,7 +1,6 @@
-# Summer vacation milestone
+# Summer Milestone
 
-
-## Editor:
+### Editor:
 
 Must have:
 - create slide
@@ -51,3 +50,23 @@ Could have:
 - How to save decks
 - How to organize decks (tagging / folders)
 - Adding & organizing content on slides
+
+# Milestones until Summer
+
+### May Milestone
+
+- Login / Registration 
+- CRUD operations on deck level
+
+### June Milestone
+
+- Social feed 
+- 1st element and underlying system of editor
+
+### July Milestone
+
+- Slide level organisation
+- More editor elements
+
+
+

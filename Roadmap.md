@@ -18,7 +18,7 @@ Must have:
 - create deck
 - save deck
 - publish deck
-- share link to deck
+- ~~share link to deck~~
 - view deck
 
 Should have:

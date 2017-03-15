@@ -6,11 +6,11 @@ Conceptual
 
 - [Ideas](Ideas)
 - [Questions](Questions)
-- [View mode](View mode)
-- [Print mode](Print mode)
+- [View mode](View+mode)
+- [Print mode](Print+mode)
 - [Components](Components)
-- [Slide types](Slide types)
-- [Layout rules](Layout rules)
+- [Slide types](Slide+types)
+- [Layout rules](Layout+rules)
 - [Buttons](Buttons)
 
 Application architecture
@@ -24,10 +24,10 @@ Application architecture
 
 Contributing
 
-- [General Guidelines](General Guidelines)
-- [Design Guidelines](Design Guidelines)
-- [Style Guides](Style Guides)
+- [General Guidelines](General+Guidelines)
+- [Design Guidelines](Design+Guidelines)
+- [Style Guides](Style+Guides)
 
 Contributors
 
-- [Bachelorproject HoGent/UGent](Bachelorproject HoGent-UGent)
+- [Bachelorproject HoGent/UGent](Bachelorproject+HoGent-UGent)

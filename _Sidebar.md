@@ -15,7 +15,7 @@ Conceptual
 
 Application architecture
 
-- [Architecture overview](Architecture_overview)
+- [Architecture overview](Architecture+overview)
 - [Back-end](Back-end)
   - [Authentication](Authentication)
   - [Authorization](Authorization)

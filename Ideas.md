@@ -19,3 +19,6 @@ Dividing decks like this by course also allows quite nicely to apply @rein's ide
 
 # Saving, synchronizing and publishing
 
+- The application autosaves changes to local storage. In the first draft, each save is a commit.
+- The application synchronizes these changes to the platform when internet connectivity is available
+- 

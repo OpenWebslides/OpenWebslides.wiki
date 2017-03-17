@@ -16,3 +16,6 @@ Dividing decks like this by course also allows quite nicely to apply @rein's ide
         -  Follow a single deck, and get notifications each time someone makes modifications to it
         -  Follow a person, and get notifications for what that person does,
         -  Follow a course, and get notification for the most important events in its decks.
+
+# Saving, synchronizing and publishing
+

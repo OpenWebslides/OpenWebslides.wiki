@@ -1,5 +1,5 @@
 - How to add content?
-- How does saving work?
+- ~~How does saving work?~~
 - ~~Organisation of decks: folders, tags, ...?~~
 - Initial repository: standard layout, nothing?
 

@@ -1,4 +1,5 @@
 # Modules
 
-- Auth
-- Core (git)
+- Authentication/authorization
+- Core
+- RESTful API

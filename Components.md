@@ -32,13 +32,13 @@ Notes:
 - [none]
 
 ## Description list
-A sequence of key-value pairs, for instance words with their definitions, or actor-lines pairs in a movie script.
+A sequence of key-value groups, for instance words with their definitions.
 
 Corresponding HTML elements: `<dl></dl>` (see 'notes')
 
 Notes:
 - When a user insers a table with only two columns and no headings, suggest a description list might be a better match for their content?
-- Standard description lists are difficult to style because of the lack of a `<di>` (description-item) element that groups each `<dt>` / `<dd>` pair. A (not-entirely-semantic-but-much-more-practical) alternative is to write it like this: 
+- Standard description lists are difficult to style because of the lack of a `<di>` (description-item) element that groups the linked `<dt>` / `<dd>` items. A (not-entirely-semantic-but-much-more-practical) alternative is to write it like this: 
 
         <div class="description-list">
             <dl>
@@ -47,29 +47,33 @@ Notes:
             </dl>
             <dl>
                 <dt>Key 2</dt>
-                <dd>Value 2</dd>
+                <dd>Value 2a</dd>
+                <dd>Value 2b</dd>
             </dl>
         </div>
 
      which allows for much more robust styling. Another alternative is to use the WHATWG proposal (see [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl#Wrapping_name-value_groups_in_%3Cdiv%3E_elements)). Pros: more semantic. Cons: probably won't validate.
+- The HTML spec allows mapping multple `<dt>` elements to multiple `<dd>` elements. Should we match this, or only allow a one-on-one relationship (which would greatly simplify both styling and the user interface)?
 
 
 ## Quote
-TODO
+Section of text that was previously written or spoken by another person and included in the slide as a reference or clarification.
 
 Corresponding HTML elements: `<blockquote></blockquote>`
 
 Notes:
-- [none]
+- Possible options: add a quote source, an image of the author / speaker, etc.
+- Should we encourage providing a source for every quote (by decreasing slide health if one isn't provided)?
 
 
 ## Code
-TODO
+Section of computer code.
 
 Corresponding HTML elements: `<code></code>`
 
 Notes:
 - Should the code tag be wrapped in a `<pre>` tag (the recommended way to preserve whitespace, indents, etc. in code)? If so, how to handle the overflow?
+- Should we add an option to select the code language, to allow for automatic syntax highlighting?
 
 
 ## Table

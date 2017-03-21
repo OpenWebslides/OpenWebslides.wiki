@@ -110,7 +110,7 @@ Notes:
 ## Video
 An embedded video fragment.
 
-Corresponding HTML elements: `<video></video>` (if at all possible?)
+Corresponding HTML elements: `<video>` (if at all possible?)
 
 Notes:
 - Should the user just provide the URL of the video (if it uses a popular video hosting service such as Youtube), or should the user insert the entire code the hosting service provides for the purpose of embedding the video? Do all popular video hosting services work with the `<video>` HTML5 tag, or is other markup necessary? More research needed.
@@ -119,7 +119,7 @@ Notes:
 ## Audio
 An embedded audio fragment.
 
-Corresponding HTML elements: `<audio></audio>` (if at all possible?)
+Corresponding HTML elements: `<audio>` (if at all possible?)
 
 Notes:
 - See 'video'
@@ -146,10 +146,11 @@ Notes:
 ## Embedded object
 Embedded content from outside sources, or content that cannot be represented with the default component types and needs to be separately coded and then included in the slide.
 
-Corresponding HTML elements: `<iframe />`, `<embed />`, `<object></object>`, possibly `<svg>`
+Corresponding HTML elements: `<iframe/>`, `<embed>`, `<object>`, possibly `<svg>`
 
 Notes:
 - What are the limitations that should be put on embedded content? (Or: should there be limitations?)
+- Should `<svg>` be in this category or should it get its own component type?
 - More research needed
 
 

@@ -22,6 +22,7 @@ Application architecture
   - [Authorization](Authorization)
   - [API](API)
 - [Front-end](Front-end)
+  - [Front-end style guide](Front+end+style+guide)
 
 Contributing
 

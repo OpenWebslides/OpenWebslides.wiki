@@ -105,6 +105,7 @@ Notes:
 - How to discourage users from using images in inappropriate ways (for instance, including an image of a table where an actual table element would be more appropriate)? 
 - Should there be a distinction between an 'illustrative image' and a 'central/primary image', which would be treated differently by the layout engine?
 - Should users be allowed to add 'decorative images'? Cons: ideally, this sort of decoration should be handled by the theme. Pros: if we don't allow this, users will probably just use 'illustrative images' for this purpose and there is no way to automatically check for this kind of misuse. By making 'decorative images' a separate category, the layout engine will be more easily able to process them.
+- How to encourage / enforce the use of the `alt` attribute to keep the slides accessible?
 
 
 ## Video

@@ -30,7 +30,7 @@ A lot of accessibility concerns can be avoided by simply writing correct, semant
 
 Keyboard accessibility involves making sure all elements / functionality are easily reachable for keyboard/screenreader users, and that keyboard navigation is intuïtive.
 
-- Make sure all interactive functionality is usable by keyboard, e.g. don't attach a click event to a `<span>` without making it focusable and implementing some form of keyboard activation for it. Use elements that are interactive by default (e.g. `<button>`) wherever possible.
+- Make sure all interactive functionality is usable by keyboard, e.g. don't attach a click event to a `<span>` without making it focusable and implementing some form of keyboard activation for it. Use elements that are interactive by default (e.g. `<button>`) whenever possible.
 - Make sure tab order is the same as visual order. Keyboard focus should follow a logical pattern and not suddenly jump to a different part of the page. (`position: absolute;` is often the culprit in these cases. Use with caution.)
 - When interactively changing the page, make sure keyboard focus is changed appropriately. For instance, when displaying a modal window, make sure to move keyboard focus inside the modal and prevent it from accessing the rest of the page until the modal window is closed.
 - Don't add `:hover` functionality without implementing similar `:focus` functionality. For example, dropdown menus should be accessible on hover *and* when receiving keyboard focus. Use javascript if necessary.
@@ -52,15 +52,65 @@ Keyboard accessibility involves making sure all elements / functionality are eas
 ## Other accessibility improvements
 
 - Make sure clickable items are large enough to be easily usable for inexperienced mouse users / people with impaired motor skills.
-- When appropriate, use the `display: block;` and/or `padding` CSS properties to make the clickable area on links larger. For instance, when creating a dropdown menu, use `display: block` on the link elements to make sure they expand to the full width of their container.
+- When appropriate, use the `display: block;` and/or `padding` CSS properties to make the clickable area on links larger. For instance, when creating a dropdown menu, use `display: block;` on the link elements to make sure they expand to the full width of their container.
+- Avoid using `px` units for font sizes, as these override any custom font size settings the user has made in their browser. Use `%`, `em` or `rem` instead. (These have the added advantage of being more maintainable, even if there is a slight learning curve.) Some good info on the subject can be found [here](https://j.eremy.net/confused-about-rem-and-em/).
 
 
 ## Mobile devices
 
-TODO
+- Keep in mind `:hover` effects won't work on most mobile devices (as previously covered under 'keyboard accessibility').
+- Use a [mobile first](https://www.smashingmagazine.com/2017/03/resilient-web-design/#changing-mindset) approach to responsive design.
+- More info on responsive design can be found in the 'Maintainability' section.
 
 
 
 # Maintainability
 
-TODO
+## General
+
+- Avoid the use of inline styles.
+- [TODO]
+
+
+## CSS classes naming convention
+ 
+- [TODO]
+
+
+## Responsive design best practices
+
+- Use a mobile first approach; write CSS so that only `min-width` (and very occasionally `min-height`) media queries are necessary. Mobile first design has the advantage of being backwards compatible with older phone browsers that may not fully support media queries.
+- Whenever possible, design fluid components that adapt to the size of their container. This allows components to be easily reused elsewhere on the page or site.
+- Whenever possible, design components that are resizable via setting their container `font-size`. This can be achieved by exclusively using `em` and `%` units. (As opposed to `rem` units. `px` units should be avoided altogether.)
+- Avoid using media queries for effects that can be achieved using fluid widths, positioning, or the max-width and min-width properties. This has the advantage of making components more portable and often greatly simplifies the code.
+- Use a respond-to sass mixin instead of directly writing media queries. This allows you to dynamically turn responsivity on and off if necessary (which comes in handy for debugging & backwards compatibility purposes). Example: 
+
+        // lets you disable responsive design site-wide,
+        // provided the respond-to() mixin is used everywhere instead of @media
+        $respond-to__enabled:                   true !default;
+        // the maximum breakpoint width until which content is still included if respond-to is disabled
+        // use this to prevent styles that are intended for very large screens from being included
+        $respond-to__cutoff-when-disabled:      100em !default;
+
+        @mixin respond-to ($breakpoint) {
+            // no breakpoint; allowing false value might be usefull when mapping breakpoints to other things
+            @if $breakpoint == false { 
+                @content;
+            }
+            @elseif $respond-to__enabled == false {
+                @if $breakpoint < $respond-to__cutoff-when-disabled {
+                    @content;
+                }
+            }
+            @else {
+                @media screen and (min-width: $breakpoint) {
+                    @content;
+                }
+            }
+        }
+
+        @include respond-to ($some-breakpoint-var) {
+            // scss code for viewports wider than $some-breakpoint-var goes here
+        }
+
+

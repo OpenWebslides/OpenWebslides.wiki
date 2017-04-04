@@ -1,5 +1,9 @@
 # Updates
 
+- Jobstudents
+- Milestones
+- Current progress
+
 # Questions
 
 - Production server

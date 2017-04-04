@@ -66,20 +66,92 @@ Keyboard accessibility involves making sure all elements / functionality are eas
 
 # Maintainability
 
-## General
+## HTML best practices
 
-- Avoid the use of inline styles.
-- [TODO]
+- If something can be done without using inline styles, it should be done without using inline styles.
+- Avoid having text nodes and block nodes as siblings. For instance:
+        
+        <div class="bad-example">
+            Don't do this.
+            <ul class="bad-example__list">[...]</ul>
+        </div>
+
+        <div class="good-example">
+            <p class="good-example__text">Do this instead.</p>
+            <ul class="good-example__list">[...]</list>
+        </div>
+
+  Reason: in the first code snippet, there is no way to select only the text node. If we wanted to style the text node but not the list, we would have to apply styles to the entire `.bad-example` div, and then revert them on `.bad-example__list`. This is a) more complicated CSS and b) a maintainability problem. In the second code snippet we can directly apply our styles to `.good-example__text`, avoiding this problem.
+- Don't be afraid of using wrapper `<div>`s. An extra wrapper `<div>` is preferable to overly complex CSS code.
+- Conversely, don't insert extra `<div>`s where the use of the `:before` and `:after` pseudo-elements would suffice.
+- More specifically, *always* use wrapper `<div>`s for layout. Avoid applying 'layout' styles (for example, `width`) and 'decorative' styles (for example, `background-color`) to the same element. Example:
+        
+        <div class="bad-example">
+            <div class="bad-example__item">[...]</div>
+            <div class="bad-example__item">[...]</div>
+            <div class="bad-example__item">[...]</div>
+        </div>
+
+        .bad-example {
+            &__item {
+                width: 33.33333%;
+                background-color: blue;
+            }
+        }
+
+        <div class="good-example">
+            <div class="good-example__item">
+                <div class="good-example__some-thing">[...]</div>
+            </div>
+            <div class="good-example__item">
+                <div class="good-example__some-thing">[...]</div>
+            </div>
+            <div class="good-example__item">
+                <div class="good-example__some-thing">[...]</div>
+            </div>
+        </div>
+
+        .good-example {
+            &__item {
+                width: 33.33333%;
+            }
+            &__some-thing {
+                background-color: blue;
+            }
+        }
+        
+  Reason: separation of concerns increases the maintainability of the CSS. Also, some layout styles simply don't mesh well with decorative styles. For instance, it's not possible to add a fixed-width gutter to the `.bad-example` above.
+- Use lists to structure inline elements if possible. For example:
+        
+        <nav class="bad-example">
+            <h1>Don't do this</h1>
+            <a href="home">Home</a>
+            <a href="about">About</a>
+            <a href="contact">Contact</a>
+        </nav>
+
+        <nav class="good-example">
+            <h1>Do this instead</h1>
+            <ul>
+                <li><a href="home">Home</a></li>
+                <li><a href="about">About</a></li>
+                <li><a href="contact">Contact</a></li>
+            </ul>
+        </nav>
 
 
-## CSS classes naming convention
- 
-- [TODO]
+## CSS best practices
+
+- Pay attention to [CSS code smells](https://csswizardry.com/2012/11/code-smells-in-css/). ([Additional reading](https://csswizardry.com/2017/02/code-smells-in-css-revisited/).)
+- Avoid the use of `!important`. (This is especially important in collaborative projects.)
+- *Never* use ids for styling. *Always* use classes. [More info](https://csswizardry.com/2011/09/when-using-ids-can-be-a-pain-in-the-class/).
+- Use [single-direction margins](https://csswizardry.com/2012/06/single-direction-margin-declarations/). Single-direction margins should be `margin-top` and `margin-left`. (This is different from the linked article, but using `margin-top` over `margin-bottom` has certain advantages when defining typography.)
+- Avoid using child selectors (`.parent > .child`) unless absolutely necessary. Instead, use the BEM class naming convention (see the naming conventions section below) to indicate structure in components. Avoiding child selectors allows the HTML structure to change (for instance, by adding a wrapper `<div>`) without breaking the associated CSS. Child selectors should only be used in cases where components are nestable, to avoid having to revert styles on the nested component.
 
 
 ## Responsive design best practices
 
-- Use a mobile first approach; write CSS so that only `min-width` (and very occasionally `min-height`) media queries are necessary. Mobile first design has the advantage of being backwards compatible with older phone browsers that may not fully support media queries.
+- Use a mobile first approach; write CSS so that only `min-width` (and very occasionally `min-height`) media queries are necessary. Using single-direction media queries greatly simplifies the CSS and makes it easier to maintain. Mobile first design has the advantage of being backwards compatible with older phone browsers that may not fully support media queries.
 - Whenever possible, design fluid components that adapt to the size of their container. This allows components to be easily reused elsewhere on the page or site.
 - Whenever possible, design components that are resizable via setting their container `font-size`. This can be achieved by exclusively using `em` and `%` units. (As opposed to `rem` units. `px` units should be avoided altogether.)
 - Avoid using media queries for effects that can be achieved using fluid widths, positioning, or the max-width and min-width properties. This has the advantage of making components more portable and often greatly simplifies the code.
@@ -112,5 +184,18 @@ Keyboard accessibility involves making sure all elements / functionality are eas
         @include respond-to ($some-breakpoint-var) {
             // scss code for viewports wider than $some-breakpoint-var goes here
         }
+
+
+## CSS classes naming conventions
+ 
+- [TODO]
+
+
+
+
+
+
+
+
 
 

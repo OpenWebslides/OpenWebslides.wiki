@@ -6,7 +6,7 @@ Conceptual
 
 - [Ideas](Ideas)
 - [Questions](Questions)
-- [Glossary](Glossary)
+- [Vocabulary](Vocabulary)
 - [View mode](View+mode)
 - [Print mode](Print+mode)
 - [Components](Components)

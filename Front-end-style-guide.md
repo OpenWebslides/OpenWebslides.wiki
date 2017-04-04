@@ -23,7 +23,7 @@ A lot of accessibility concerns can be avoided by simply writing correct, semant
         </body>
 
 - Conversely, don't use semantic tags when a `<div>` is more appropriate (i.e. for grouping / styling purposes). See also [this page](http://html5doctor.com/avoiding-common-html5-mistakes).
-- Use the appropriate `<h1>`-`<h6>` tags, so that a document outline generated from them provides an accurate representation of the page content. This allows screenreader users to quickly find the content they're looking for.
+- Use the appropriate `<h1>`-`<h6>` tags, so that a document outline generated from them provides an accurate representation of the page content. This allows screenreader users who navigate by headings to quickly find the content they're looking for.
 
 
 ## Keyboard accessibility
@@ -33,7 +33,7 @@ Keyboard accessibility involves making sure all elements / functionality are eas
 - Make sure all interactive functionality is usable by keyboard, e.g. don't attach a click event to a `<span>` without making it focusable and implementing some form of keyboard activation for it. Use elements that are interactive by default (e.g. `<button>`) whenever possible.
 - Make sure tab order is the same as visual order. Keyboard focus should follow a logical pattern and not suddenly jump to a different part of the page. (`position: absolute;` is often the culprit in these cases. Use with caution.)
 - When interactively changing the page, make sure keyboard focus is changed appropriately. For instance, when displaying a modal window, make sure to move keyboard focus inside the modal and prevent it from accessing the rest of the page until the modal window is closed.
-- Don't add `:hover` functionality without implementing similar `:focus` functionality. For example, dropdown menus should be accessible on hover *and* when receiving keyboard focus. Use javascript if necessary.
+- Don't add `:hover` functionality without implementing similar `:focus` functionality. For example, dropdown menus should be accessible on hover *and* when receiving keyboard focus. Use JavaScript if necessary.
 - Make sure keyboard focus is clearly visible. If necessary, use the `:focus` pseudo-class to provide extra styling.
 - Include [skip links](http://webaim.org/techniques/skipnav/) to major parts of the page.
 
@@ -188,9 +188,25 @@ Keyboard accessibility involves making sure all elements / functionality are eas
 
 ## CSS classes naming conventions
  
-- [TODO]
+- Use the [BEM naming convention](http://getbem.com/) to indicate structure inside components. 
+- (Need more feedback on this) Use the following prefixes to indicate different [kinds of classes](https://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/):
+  - `.c_[...]`: this element is a component. (There should be a one-on-one mapping between these and ReactJS components.) For example: `.c_slide-health`.
+  - `.o_[...]`: this element is an object. It can be reused in all kinds of different contexts. For example: `.o_button`.
+  - `.u_[...]`: an utility class that is applied to this element. For example: `.u_align-right`.
+  - `.is_[...]` or `.has_[...]`: indicates a (temporary) state on an object or component. For example: `.o_menu__item.is_current`.
+  - `.js_[...]`: this class has JavaScript functionality hooked up to it. For example: `.js_collapsible`
+- Class names should be all lowercase. If a class name consists of separate words, these should be connected using a dash. Do not use double dashes or underscores except when indicating a block element or modifier as described by the BEM methodology. Do not use single underscores except to indicate a class type. **Bad** example: `.c_slideHealth__progress_bar`. **Good** example: `.c_slide-health__progress-bar`.
+- Use semantic class names. When possible, choose class names that describe what an element *does*, rather than what it *looks* like. For example, an element named `.o_button--orange` might be descriptive at the time it is created, but what if the color changes at a later time? We would have to change the class name everywhere it is used. Better names could be  `.o_button--highlighted` or `.o_button--primary`, depending on the role of this button on the page.
+- *Never* use previously defined classes outside of the context they were intended to be used in. For example, do not reuse `.c_slide-health__progress-bar` outside of the `.c_slide-health` component, even if the other element should be styled exactly like it. Refactor the CSS instead. (For instance, extract the common styles into an `.o_progress-bar` object and reuse that one in both locations.) 
+- Also, before refactoring the CSS, consider if both elements need to be styled the same because they have the same function, or simply because of coincidence. If the styles of one element change, should the other change too? If yes, refactor the CSS. If no, simply copypaste the common styles and develop both element independently of each other.
+- Do not hook up Javascript functionality to anything other than a `.js_[...]` class, and do not apply styles to a `.js_[...]` class. If styles are necessary, use a component or object class in conjunction with the `.js_[...]` class. For example: `<div class="o_collapsible js_collapsible">`.
 
 
+
+# Questions
+
+- Which browsers to support?
+- ...
 
 
 

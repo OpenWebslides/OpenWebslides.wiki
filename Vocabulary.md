@@ -6,6 +6,7 @@
 - Content block: atomic piece of information
 - (Content) hierarchy: parent-child structure of content blocks
 - Slide hierarchy: parent-child structure of slides
+- Tag: keyword applied to a deck
 
 # Look and feel
 

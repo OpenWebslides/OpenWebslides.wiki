@@ -54,6 +54,7 @@ Keyboard accessibility involves making sure all elements / functionality are eas
 - Make sure clickable items are large enough to be easily usable for inexperienced mouse users / people with impaired motor skills.
 - When appropriate, use the `display: block;` and/or `padding` CSS properties to make the clickable area on links larger. For instance, when creating a dropdown menu, use `display: block;` on the link elements to make sure they expand to the full width of their container.
 - Avoid using `px` units for font sizes, as these override any custom font size settings the user has made in their browser. Use `%`, `em` or `rem` instead. (These have the added advantage of being more maintainable, even if there is a slight learning curve.) Some good info on the subject can be found [here](https://j.eremy.net/confused-about-rem-and-em/).
+- Avoid conveying information only with color, to keep things accessible for (color)blind users.
 
 
 ## Mobile devices

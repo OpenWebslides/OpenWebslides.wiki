@@ -12,4 +12,4 @@
 - Templates: first layout options with existing content blocks, then layout options with elements added
 - Layout options change when adding/removing content blocks
 - Slide health: only applies to text, image contraints are determined by slide layout
-- One Slideout Menu To Rule Them All, filled with either slide options/health or content block depending on context
+- One Slideout Menu To Rule Them All, contains slide options/health and optionally content block options depending on context

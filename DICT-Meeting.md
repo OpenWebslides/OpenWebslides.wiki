@@ -10,7 +10,7 @@
 - Email service
 - UGent CAS
 
-# Conclusion
+# Notes
 
 - Content-preview dual mode is too complicated
 - Content blocks: category/type, e.g. 'media' (video, image, 3d, ...), 'text'

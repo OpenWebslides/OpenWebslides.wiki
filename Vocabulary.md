@@ -1,7 +1,7 @@
 # Conceptual
 
 - Deck: set of slides
-- Collection: set of decks
+- Collection: set of related decks
 - Slide: related content that fits on one screen
 - Content block: atomic piece of information
 - (Content) hierarchy: parent-child structure of content blocks

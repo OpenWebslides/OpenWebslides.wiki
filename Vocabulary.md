@@ -22,3 +22,4 @@
 - Collaborator: someone who has direct access to decks
 - Contributor: someone who has indirect access to decks (by suggesting changes)
 - Administrator
+- Organization: set of users

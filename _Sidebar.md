@@ -11,7 +11,6 @@ Conceptual
 - [Print mode](Print+mode)
 - [Components](Components)
 - [Slide types](Slide+types)
-- [Layout rules](Layout+rules)
 - [Buttons](Buttons)
 
 Application architecture

@@ -9,7 +9,7 @@ Conceptual
 - [Vocabulary](Vocabulary)
 - [View mode](View+mode)
 - [Print mode](Print+mode)
-- [Components](Components)
+- [Content blocks](Content+blocks)
 - [Slide types](Slide+types)
 - [Buttons](Buttons)
 

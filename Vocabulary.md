@@ -23,3 +23,4 @@
 - Contributor: someone who has indirect access to decks (by suggesting changes)
 - Administrator
 - Organization: set of users
+- Organization administrator

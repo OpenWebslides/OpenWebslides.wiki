@@ -1,9 +1,3 @@
-# Questions
-
-- Production server
-- Email service
-- UGent CAS
-
 # Notes
 
 - Content-preview dual mode is too complicated

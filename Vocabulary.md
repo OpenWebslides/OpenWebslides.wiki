@@ -2,11 +2,14 @@
 
 - Deck: set of slides
 - Collection: set of decks
-- Slide: content that fits on one screen
+- Slide: related content that fits on one screen
+- Content: atomic piece of information
 
-- Content (block): heading, text, image, list, ...
-- Layout: relative placement of content blocks
-- Style/theme: 
+# Look and feel
+
+- Layout: relative placement of content blocks within a slide
+- Theme: look and feel of the deck concerning background, fonts, banners
+- Template
 
 # Technical
 

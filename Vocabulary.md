@@ -13,3 +13,12 @@
 - Layout: relative placement of content blocks within a slide
 - Theme: look and feel of the deck concerning background, fonts, banners
 - Template: predetermined combination of layout and content hierarchy
+
+# Users
+
+- Guest
+- Member: someone who is signed in 
+- Owner: creator of a deck
+- Collaborator: someone who has direct access to decks
+- Contributor: someone who has indirect access to decks (by suggesting changes)
+- Administrator

@@ -1,7 +1,8 @@
 # Conceptual
 
-- Deck: collection of slides
-- Collection: collection of decks
+- Deck: set of slides
+- Collection: set of decks
+- Slide: content that fits on one screen
 
 - Content (block): heading, text, image, list, ...
 - Layout: relative placement of content blocks

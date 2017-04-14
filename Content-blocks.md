@@ -1,8 +1,8 @@
-# Possible component types
+# Possible content block types
 
 
 ## Idea summary
-Alternative name for a 'title', meant to encourage people to write descriptive titles. On most slides, there will be one first-level 'idea summary' (the 'main message'), with all of the other components nested underneath it. 
+Alternative name for a 'title', meant to encourage people to write descriptive titles. On most slides, there will be one first-level 'idea summary' (the 'main message'), with all of the other content blocks nested underneath it. 
 Other 'idea summaries' can be nested underneath a first-level 'idea summary' (creating 'subtitles' / 'main points').
 
 Corresponding HTML tags: `<h1>` - `<h6>` (see 'notes')
@@ -19,7 +19,7 @@ Further explanation of an idea (in case it's a child element of an idea summary)
 Corresponding HTML tags: `<p>` (see 'notes')
 
 Notes:
-- Should clarifications be limited to being child elements of other components (i.e. a 'clarification' cannot be a first-level element)? If so, how should this be communicated? (For instance, disabling the toolbar button, preventing the slide from being saved, etc.) Or should this be a 'soft limit', in that it is possible for the user to do this, but the 'slide health' will go red?
+- Should clarifications be limited to being child elements of other content blocks (i.e. a 'clarification' cannot be a first-level element)? If so, how should this be communicated? (For instance, disabling the toolbar button, preventing the slide from being saved, etc.) Or should this be a 'soft limit', in that it is possible for the user to do this, but the 'slide health' will go red?
 - Should multiple paragraphs inside one 'clarification' be allowed? If so, the `<p>` tag cannot be used and we need a container. For instance `<div class="clarification"></div>` with multiple `<p>` tags inside.
 
 
@@ -93,7 +93,7 @@ Corresponding HTML elements: ?
 
 Notes:
 - Should it require an underlying `<table>` element (for screenreader compatibility)? 
-- Or: maybe 'graphical representation' should just be an option of the 'table' component (similar to the ordered/unordered option of lists). 
+- Or: maybe 'graphical representation' should just be an option of the 'table' content block (similar to the ordered/unordered option of lists). 
 
 
 ## Image
@@ -141,17 +141,17 @@ Data that is represented in a tree structure, i.e. an element can have one or mo
 Corresponding HTML elements: ?
 
 Notes: 
-- Does this need to be a separate component, or is it included with 'embedded object' (see below)?
+- Does this need to be a separate content block, or is it included with 'embedded object' (see below)?
 
 
 ## Embedded object
-Embedded content from outside sources, or content that cannot be represented with the default component types and needs to be separately coded and then included in the slide.
+Embedded content from outside sources, or content that cannot be represented with the default content block types and needs to be separately coded and then included in the slide.
 
 Corresponding HTML elements: `<iframe/>`, `<embed>`, `<object>`, possibly `<svg>`
 
 Notes:
 - What are the limitations that should be put on embedded content? (Or: should there be limitations?)
-- Should `<svg>` be in this category or should it get its own component type?
+- Should `<svg>` be in this category or should it get its own content block type?
 - More research needed
 
 
@@ -163,7 +163,7 @@ Notes:
 
 
 
-# Component hierarchy
+# Content block hierarchy
 
 ## Which components are allowed where?
 TODO

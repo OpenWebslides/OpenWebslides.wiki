@@ -21,4 +21,7 @@ Dividing decks like this by course also allows quite nicely to apply @rein's ide
 
 - The application autosaves changes to local storage. In the first draft, each save is a commit.
 - The application synchronizes these changes to the platform when internet connectivity is available
-- 
+
+# Organizations
+
+People should be able to create organizations within the platform. These organizations can be schools, universities but also groups of students who are working together. Slidedecks should have the option to be visible to organizations members only.

@@ -5,4 +5,4 @@
 
 ## Other
 
-- Separation of [layout](Layout+rules) and style
+- Separation of layout and style

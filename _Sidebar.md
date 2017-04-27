@@ -18,7 +18,6 @@ Application architecture
 - Back-end
   - [Authentication](Authentication)
   - [Authorization](Authorization)
-  - [API](API)
 - Front-end
   - [Front-end style guide](Front+end+style+guide)
 

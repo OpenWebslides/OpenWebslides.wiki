@@ -17,12 +17,11 @@
 # Users
 
 - Guest
-- Member: someone who is signed in
+- User: someone who is signed in
 - Owner: creator of a deck
 - Collaborator: someone who has direct access to decks
 - Contributor: someone who has indirect access to decks (by suggesting changes)
-- Administrator
-- Organization: set of users
-- Organization administrator
-
-**Request for changes 19/04**: change _Member_ to _User_, and define _Member_ as _member of an organization_
+- Administrator?
+- Organization: set of members
+- Member: member of an organization
+- Organization administrator?

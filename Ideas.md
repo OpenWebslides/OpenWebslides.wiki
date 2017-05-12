@@ -1,3 +1,7 @@
+# Slidedecks
+
+- "Continue where you left off"-button
+
 # Platform
 
 1) I think a great social-related feature would be the **possibility to ask questions**  about the course material directly on single slides. This would allow all students to benefit from the question/answer, and it's likely that future students will have similar questions to which they'll immediately have an answer.

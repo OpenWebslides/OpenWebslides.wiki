@@ -193,6 +193,7 @@ Keyboard accessibility involves making sure all elements / functionality are eas
 - (Need more feedback on this) Use the following prefixes to indicate different [kinds of classes](https://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/):
   - `.c_[...]`: this element is a component. (There should be a one-on-one mapping between these and ReactJS components.) For example: `.c_slide-health`.
   - `.o_[...]`: this element is an object. It can be reused in all kinds of different contexts. For example: `.o_button`.
+  - `.l_[...]`: this element is used only for (usually large-scale) layout. For example: `.l_page__item--header`.
   - `.u_[...]`: an utility class that is applied to this element. For example: `.u_align-right`.
   - `.is_[...]` or `.has_[...]`: indicates a (temporary) state on an object or component. For example: `.o_menu__item.is_current`.
   - `.js_[...]`: this class has JavaScript functionality hooked up to it. For example: `.js_collapsible`

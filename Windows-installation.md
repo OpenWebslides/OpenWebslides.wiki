@@ -45,3 +45,19 @@ Restart your shell and install Ruby:
 ```
 $ rvm install ruby-2.4.0
 ```
+
+Create a gemset:
+
+```
+$ rvm use ruby-2.4.0@openwebslides --create
+```
+
+# Platform
+
+Clone the repository:
+
+```
+$ git clone https://github.com/OpenWebslides/OpenWebslides
+```
+
+Follow the steps in the [README](https://github.com/OpenWebslides/OpenWebslides#getting-started).

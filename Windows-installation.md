@@ -15,8 +15,11 @@ Install Cygwin including the following packages:
 - libtool
 - libcrypt-devel
 - libffi-devel
+- libpq-devel
+- libiconv-devel
 - libyaml-devel
 - libyaml0_2
+- libsqlite3-devel
 - make
 - mingw64-i686-gcc-g++
 - nano
@@ -25,6 +28,7 @@ Install Cygwin including the following packages:
 - openssl
 - openssl-devel
 - patch
+- postgres-devel
 - readline
 - unzip
 - zlib

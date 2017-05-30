@@ -43,13 +43,13 @@ $ curl -sSL https://get.rvm.io | bash -s stable
 Restart your shell and install Ruby:
 
 ```
-$ rvm install ruby-2.4.0
+$ rvm install ruby-2.4.1
 ```
 
 Create a gemset:
 
 ```
-$ rvm use ruby-2.4.0@openwebslides --create
+$ rvm use ruby-2.4.1@openwebslides --create
 ```
 
 # Platform

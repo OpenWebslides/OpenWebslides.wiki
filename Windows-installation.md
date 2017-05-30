@@ -64,4 +64,24 @@ Clone the repository:
 $ git clone https://github.com/OpenWebslides/OpenWebslides
 ```
 
-Follow the steps in the [README](https://github.com/OpenWebslides/OpenWebslides#getting-started).
+
+Then install all dependencies:
+
+```
+$ # Back-end dependencies
+$ gem install bundler --no-ri --no-rdoc
+$ bundle install
+
+$ # Front-end dependencies
+$ yarn install
+```
+
+Due to [some bug](https://www.cygwin.com/ml/cygwin/2016-06/msg00378.html), some libraries are not detected. Use the following commands to fix this:
+
+```
+$ ln -s /cygdrive/c/Windows/System32/user32.dll /usr/lib/user32
+$ ln -s /cygdrive/c/Windows/System32/kernel32.dll /usr/lib/kernel32
+$ ln -s /cygdrive/c/Windows/System32/advapi32.dll /usr/lib/advapi32
+```
+
+Follow further steps in the [README](https://github.com/OpenWebslides/OpenWebslides#getting-started).

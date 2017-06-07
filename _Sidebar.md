@@ -15,9 +15,7 @@ Conceptual
 
 Application architecture
 
-- Back-end
-  - [Authentication](Authentication)
-  - [Authorization](Authorization)
+- [Authorization](Authorization)
 - Front-end
   - [Front-end style guide](Front+end+style+guide)
 

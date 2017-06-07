@@ -16,7 +16,7 @@ Document code when applicable.
 
 # Branching
 
-There are three fixed branches: `master`, `frontend` and `backend`.
+There are three main branches: `master`, `frontend` and `backend`.
 
 - Keep the `master` branch stable and production ready
 - The `frontend` and `backend` branches are used as unstable development branches

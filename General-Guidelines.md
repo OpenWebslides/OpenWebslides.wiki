@@ -43,4 +43,5 @@ When merging into master:
 
 # Releasing
 
+- Bump version numbers using separate commits (`Bump version to v2.0`)
 - Tag releases with versions and/or suffixes (e.g. `v1.2.5`, `v1.0-rc1`, `v2.0-alpha`)

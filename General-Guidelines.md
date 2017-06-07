@@ -40,3 +40,7 @@ When merging into master:
 - Submit a pull request on GitHub and assign another team member for review
 - When the CI build passes and the reviewer has reviewed the pull request, merge it into master
 - Update `frontend` or `backend` to match `master`
+
+# Releasing
+
+- Tag releases with versions and/or suffixes (e.g. `v1.2.5`, `v1.0-rc1`, `v2.0-alpha`)

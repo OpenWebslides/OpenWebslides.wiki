@@ -22,15 +22,16 @@ There are three main branches with an infinite lifetime:
 - `master`
 - `frontend`
 - `backend`
+- `operations`
 
-The `master` branch contains stable and production-ready code. The `frontend` and `backend` branches are unstable development branches. The backend code on the `frontend` branch is kept stable (which means derived directly from `master`) and vice versa. Never develop directly on either of these branches, use feature branches instead. When the code in the `frontend` and `backend` reaches a stable state, it can be merged back into `master`.
+The `master` branch contains stable and production-ready code. The `frontend`, `backend` and `operations` branches are unstable development branches. The backend code on the `frontend` branch is kept stable (which means derived directly from `master`) and vice versa. Never develop directly on either of these branches, use feature branches instead. When the code in a development branch reaches a stable state, it can be merged back into `master`.
 
 Next to the main branches there are several short-lived branches:
 
-- Feature branches (using the `frontend-` or `backend-` prefix)
+- Feature branches (using the `frontend-`, `backend-` or `operations-` prefix)
 - Bugfix branches (using the `fix-` prefix)
 
-These branches may branch off from `frontend` or `backend`. They must merge back into the respective `frontend` or `backend`.
+These branches may branch off from the development branches. They must merge back into their respective parent branch.
 
 Make sure the default git push behaviour is set to `simple`: `git config --global push.default simple`.
 

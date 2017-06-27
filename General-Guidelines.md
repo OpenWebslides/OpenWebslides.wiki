@@ -8,7 +8,7 @@
 # Commits
 
 - Commit atomic changes (don't change two things in one commit)
-- Never move or rename a file and change the code in the same commit (except when adjusting paths, imports, ...)
+- Never move or rename a file and change the code in the same commit (except for adjusting paths, imports, ...)
 - Enable overcommit (see README)
 
 # Testing

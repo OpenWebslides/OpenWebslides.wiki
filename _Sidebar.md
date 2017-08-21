@@ -17,6 +17,8 @@ Application architecture
 - [Authorization](Authorization)
 - Front-end
   - [Front-end style guide](Front+end+style+guide)
+- Back-end
+  - [Back-end best practices](Back+end+best+practices)
 
 Contributing
 

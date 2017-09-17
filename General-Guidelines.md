@@ -10,6 +10,7 @@
 - Commit atomic changes (don't change two things in one commit)
 - Never move or rename a file and change the code in the same commit (except for adjusting paths, imports, ...)
 - Enable overcommit (see README)
+- Try to reference issues and pull requests whenever possible (especially in bug fixes)
 
 # Testing
 
@@ -45,4 +46,4 @@ Use a short name that explains the feature or fix in a clear and concise way (e.
 
 # Releasing
 
-Since the `master` branch always contains the latest stable code, it should always be ready to be pushed into production. Before doing this however, bump the version in a separate commit: `Bump version to v2.0`. Then tag the commit with their versions (including suffixes such as `v1.2.5`, `v1.0-rc1`, `v2.0-alpha`).
+Since the `master` branch always contains the latest stable code, it should always be ready to be pushed into QAS/production.

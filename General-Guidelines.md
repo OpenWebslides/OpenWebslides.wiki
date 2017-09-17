@@ -29,7 +29,7 @@ The `master` branch contains stable and production-ready code. The `frontend`, `
 Next to the main branches there are several short-lived branches:
 
 - Feature branches (using the `frontend-`, `backend-` or `operations-` prefix)
-- Bugfix branches (using the `fix-` prefix)
+- Bugfix branches (using the `-fix-` infix)
 
 These branches may branch off from the development branches. They must merge back into their respective parent branch.
 

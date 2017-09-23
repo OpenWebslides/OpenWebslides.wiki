@@ -12,6 +12,8 @@
             authorId: 32, // User ID for the owner of the deck
             title: 'Test deck',
             description: 'a really nice deck',
+            collaboratorsIds: [1,5,6], // Id of people that have write access to the deck
+            conversationsIds: [4,6,46], // Id's of the conversations on that deck
           },
         },
       },

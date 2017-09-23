@@ -18,6 +18,7 @@ Application architecture
 - [Authorization](Authorization)
 - Front-end
   - [Front-end style guide](Front+end+style+guide)
+  - [Structure of the `entities` state tree] 
 - Back-end
   - [Back-end best practices](Back+end+best+practices)
 

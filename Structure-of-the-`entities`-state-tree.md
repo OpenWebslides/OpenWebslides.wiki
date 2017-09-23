@@ -49,7 +49,19 @@
 ```
 
 ## Users
-
+```js
+users: {
+      byId: {
+        '2': {
+          id: '2',
+          firstName: 'Luca',
+          lastName: 'Dorigo',
+          collaborations: [5], // Id's of the decks of with the user is marked as 'collaborator' (edit privileges)
+          decks: [1,3] // Id's of the user's own decks
+        }
+      }
+    },
+```
 
 ## Conversations:
 ```js

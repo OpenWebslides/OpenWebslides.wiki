@@ -47,3 +47,60 @@
     }
 };
 ```
+
+## Users
+
+
+## Conversations:
+```js
+conversations: {
+  byId: {
+    '1': {
+      id: '1', // Conversation Id, as stored in the backend
+      commentCount: 2, // Amount of comments in the conversation
+      createdTimeAgo: '5 days ago',
+      text: 'Please tell me!',
+      title: 'What is a microscope?',
+      contentItemId: '5-0', // Id of the content-item on which the conversation was made, currently it's a slide id
+      rating: 0,
+      rated: false,
+      secret: false,
+      edited: false,
+      flagged: false,
+      deleted: false,
+      conversationType: 'question', // One of 'question' or 'comment'
+      byCurrentUser: true,
+      user: { // Should store the user id instead...
+        firstName: 'Luca',
+        lastName: 'Dorigo'
+      }
+   }
+}
+```
+
+## Conversation Comments:
+
+```js
+ conversationComments: {
+      byId: {
+        '2': {
+          id: '2',
+          conversationId: '1',
+          contentItemId: '5-0',
+          rating: 0,
+          rated: false,
+          secret: false,
+          edited: false,
+          flagged: false,
+          deleted: false,
+          text: 'It\'s a cool thing.',
+          byCurrentUser: true,
+          user: {
+            firstName: 'Luca',
+            lastName: 'Dorigo'
+          },
+          createdTimeAgo: '5 days ago'
+        },
+    }
+}
+```

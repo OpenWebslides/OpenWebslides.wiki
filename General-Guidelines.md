@@ -27,6 +27,10 @@ There are three main branches with an infinite lifetime:
 
 The `master` branch contains stable and production-ready code. The `frontend`, `backend` and `operations` branches are unstable development branches. The backend code on the `frontend` branch is kept stable (which means derived directly from `master`) and vice versa. Never develop directly on either of these branches, use feature branches instead. When the code in a development branch reaches a stable state, it can be merged back into `master`.
 
+## UGent CAS
+
+`master` contains functionality required to use UGent CAS. The development branches may revert these commits, but the revert commits should never be merged into `master`. For this purpose, there is a `no-cas` branch that is up to date with master, but excludes the CAS functionality. Development branches should branch off of this branch instead of `master`.
+
 Next to the main branches there are several short-lived branches:
 
 - Feature branches (using the `frontend-`, `backend-` or `operations-` prefix)

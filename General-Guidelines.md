@@ -9,8 +9,9 @@
 
 - Commit atomic changes (don't change two things in one commit)
 - Never move or rename a file and change the code in the same commit (except for adjusting paths, imports, ...)
-- Enable overcommit (see README)
-- Try to reference issues and pull requests whenever possible (especially in bug fixes)
+- Enable overcommit when working on Ruby code (see README)
+- Always reference issues and pull requests whenever possible (especially in bug fixes)
+- Use a tag in your commit when you are working on a distinct feature, e.g. `[Import] fix filename bug in import procedure` or `[TLS] enable TLS communication`
 
 # Testing
 

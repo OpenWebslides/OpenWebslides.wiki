@@ -22,6 +22,7 @@ Application architecture
 - Back-end
   - [Back-end best practices](Back+end+best+practices)
 - [Deployment](Deployment)
+- [Import](Import)
 
 Contributing
 

@@ -21,6 +21,7 @@ Application architecture
   - [Structure of the `entities` state tree](Structure+of+the+`entities`+state+tree)
 - Back-end
   - [Back-end best practices](Back+end+best+practices)
+- [Deployment](Deployment)
 
 Contributing
 

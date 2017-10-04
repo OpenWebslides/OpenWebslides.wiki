@@ -34,7 +34,7 @@ $ docker-compose down; docker-compose up -d
 
 ```
 # SSH into the server
-$ ssh openwebslides@owsdev.ugent.be -i /path/to/keyfile
+$ ssh openwebslides@owsprod.ugent.be -i /path/to/keyfile
 
 # You're now in /opt/openwebslides. The app is located in /opt/openwebslides/OpenWebslides
 $ cd OpenWebslides

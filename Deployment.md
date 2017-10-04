@@ -45,6 +45,8 @@ $ git pull
 # Build the application image
 $ docker build -t openwebslides/openwebslides:latest .
 
+# Before the next step, make sure nobody is using the platform. Preferably drop a message in the relevant slack channels
+
 # Bring down the running application and restart it with the new image
 # ATTENTION: to enable TLS communication, an alternative docker-compose should be specified
 $ docker-compose down; docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d

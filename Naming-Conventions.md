@@ -8,23 +8,23 @@ General notes:
 
 ## For components:
 
-   * <componentName>_REQUESTS_START (start the saga, set the component state to "pending")
-   * <componentName>_REQUESTS_FAILURE (set an error message in the component state)
-   * <componentName>_REQUESTS_SUCCESS (set the component state to "succeeded")
+   * `<componentName>_REQUESTS_START` (start the saga, set the component state to "pending")
+   * `<componentName>_REQUESTS_FAILURE` (set an error message in the component state)
+   * `<componentName>_REQUESTS_SUCCESS` (set the component state to "succeeded")
 
 ## For entities:
 
 ### Local operations
-   * ADD_<ObjectName> (add locally)
-   * UPDATE_<ObjectName> (update locally)
-   * DELETE_<ObjectName> (delete locally)
-   * SET_<ObjectName(s)> (set existing objects in local state after fetching them from the API)
+   * `ADD_<ObjectName>` (add locally)
+   * `UPDATE_<ObjectName>` (update locally)
+   * `DELETE_<ObjectName>` (delete locally)
+   * `SET_<ObjectName(s)>` (set existing objects in local state after fetching them from the API)
 
 ### Remote operations
-   * FETCH_<ObjectName> (fetch from api)
-   * CREATE_<ObjectName> (create in api)
-   * SAVE_<ObjectName> (update in api)
-   * DESTROY_<ObjectName> (destroy in api)
+   * `FETCH_<ObjectName>` (fetch from api)
+   * `CREATE_<ObjectName>` (create in api)
+   * `SAVE_<ObjectName>` (update in api)
+   * `DESTROY_<ObjectName>` (destroy in api)
 
 # Reducers
 
@@ -37,13 +37,13 @@ See [Saga Template](+Sagas+Template) for information on the general structure of
 Regarding naming, they should follow the naming of the actions:
 
 * Component-specific sagas:
-  <ComponentName>RequestsSaga.js
+  `<ComponentName>RequestsSaga.js`
 
 * Entities-specific sagas:
-  <fetch|create|save|destroy><ObjectName>Saga.js
+  `<fetch|create|save|destroy><ObjectName>Saga.js`
 
 # API calls:
 
 Same as for sagas, they should follow the naming of the actions:
 
-<fetch|create|save|destroy><ObjectName>Api.js
+`<fetch|create|save|destroy><ObjectName>Api.js`

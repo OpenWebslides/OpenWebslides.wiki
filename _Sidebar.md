@@ -20,6 +20,7 @@ Application architecture
   - [Front-end style guide](Front+end+style+guide)
   - [Structure of the `entities` state tree](Structure+of+the+`entities`+state+tree)
   - [Sagas Template](Sagas+Template)
+  - [Naming Conventions](Naming+Conventions)
 - Back-end
   - [Back-end best practices](Back+end+best+practices)
 

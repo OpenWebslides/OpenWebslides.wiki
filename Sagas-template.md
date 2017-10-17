@@ -2,7 +2,7 @@ New proposal for splitting sagas: there should be component-specific sagas, and 
 
 # Reminder: Component state structure
 
-Each _smart_ component should have a state that looks more or less like this:
+Each component that has some sort of interaction with the API should have a state that looks more or less like this:
 
 ```js
 state = {

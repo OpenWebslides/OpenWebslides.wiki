@@ -33,16 +33,14 @@ General notes:
 
 # Sagas: 
 
-See [+Sagas+Template] for information on the general structure of sagas.
+See [Saga Template](+Sagas+Template) for information on the general structure of sagas.
 Regarding naming, they should follow the naming of the actions:
 
-## Component-specific sagas:
+* Component-specific sagas:
+  <ComponentName>RequestsSaga.js
 
-<ComponentName>RequestsSaga.js
-
-## Entities-specific sagas:
-
-<fetch|create|save|destroy><ObjectName>Saga.js
+* Entities-specific sagas:
+  <fetch|create|save|destroy><ObjectName>Saga.js
 
 # API calls:
 

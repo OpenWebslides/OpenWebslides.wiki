@@ -30,9 +30,6 @@ import {
 import { fetchSuperEntityFlow } from 'sagas/entities/super/fetchSuperEntitySaga';
 import { fetchMegaEntityFlow } from 'sagas/entities/mega/fetchMegaEntitySaga';
 
-// Selectors:
-import { getUserCollaborationsIds } from 'selectors/entities/users';
-
 export function* superComponentRequestsFlow(action) {
   // We wrap all the calls to the entities-specific sagas in a try/catch, so that if one entity-specific saga fails we can display the error message in the component.
   try {
@@ -82,7 +79,7 @@ import { put, call } from 'redux-saga/effects';
 
 import { SET_SUPER_ENTITY } from 'actions/entities/super';
 
-import fetchUserCollaborations from 'api/fetchUserCollaborationsApi';
+import fetchSuperEntities from 'api/fetchSuperEntitiesApi';
 
 // Function to convert the response json into a useable object
 function superEntityJsonToObject(superEntity) {

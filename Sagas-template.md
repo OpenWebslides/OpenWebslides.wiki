@@ -75,6 +75,7 @@ export default superComponentRequestsWatcher;
 
 These sagas are small and reusable. They correspond roughly to one API call.
 The naming should follow the one of the API calls: fetch<Object>Saga, save<Object>Saga, ...
+They are started by being called from component-specific sagas, not through a watcher.
 
 ```js
 import { put, call } from 'redux-saga/effects';

@@ -13,9 +13,6 @@ Application architecture
   - [Structure of the `entities` state tree](Structure+of+the+`entities`+state+tree)
   - [Sagas Template](Sagas+Template)
   - [Naming Conventions](Naming+Conventions)
-- Back-end
-  - [Back-end best practices](Back+end+best+practices)
 
 Contributing
-
 - [Design Guidelines](Design+Guidelines)

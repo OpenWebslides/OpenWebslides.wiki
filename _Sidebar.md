@@ -18,5 +18,4 @@ Application architecture
 
 Contributing
 
-- [General Guidelines](General+Guidelines)
 - [Design Guidelines](Design+Guidelines)

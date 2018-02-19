@@ -1,6 +1,5 @@
 - [Home](Home)
 - [Team](Team)
-- [Links](Links)
 
 Conceptual
 

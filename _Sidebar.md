@@ -5,8 +5,6 @@ Conceptual
 
 - [Ideas](Ideas)
 - [Content blocks](Content+blocks)
-- [Slide types](Slide+types)
-- [Buttons](Buttons)
 
 Application architecture
 

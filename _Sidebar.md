@@ -4,8 +4,6 @@
 Conceptual
 
 - [Ideas](Ideas)
-- [View mode](View+mode)
-- [Print mode](Print+mode)
 - [Content blocks](Content+blocks)
 - [Slide types](Slide+types)
 - [Buttons](Buttons)

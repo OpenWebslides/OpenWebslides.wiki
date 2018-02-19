@@ -4,7 +4,6 @@
 Conceptual
 
 - [Ideas](Ideas)
-- [Questions](Questions)
 - [Vocabulary](Vocabulary)
 - [View mode](View+mode)
 - [Print mode](Print+mode)
